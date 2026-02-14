@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CV - Rafa</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    justify-content: center;
+    padding: 40px 10px;
+}
+
+.container {
+    width: 100%;
+    max-width: 1000px;
+    background: #ffffff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+    display: flex;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 35%;
+    background: linear-gradient(180deg, #1e3c72, #2a5298);
+    color: white;
+    padding: 30px;
+}
+
+.sidebar h1 {
+    font-size: 22px;
+    margin-bottom: 5px;
+}
+
+.job-title {
+    font-size: 14px;
+    color: #ffd369;
+    margin-bottom: 25px;
+}
+
+.sidebar h3 {
+    margin-top: 20px;
+    margin-bottom: 10px;
+    font-size: 16px;
+    border-bottom: 1px solid rgba(255,255,255,0.3);
+    padding-bottom: 5px;
+}
+
+.sidebar p {
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar ul li {
+    font-size: 14px;
+    margin-bottom: 6px;
+    padding-left: 10px;
+}
+
+/* MAIN CONTENT */
+.main-content {
+    width: 65%;
+    padding: 40px;
+}
+
+.main-content h2 {
+    color: #2a5298;
+    margin-bottom: 10px;
+    position: relative;
+}
+
+.main-content h2::after {
+    content: "";
+    width: 50px;
+    height: 3px;
+    background: #764ba2;
+    display: block;
+    margin-top: 5px;
+    border-radius: 3px;
+}
+
+.main-content p {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.item {
+    margin-bottom: 15px;
+}
+
+.item span {
+    font-size: 13px;
+    color: gray;
+}
+
+/* Responsive */
+@media(max-width: 768px){
+    .container {
+        flex-direction: column;
+    }
+    .sidebar, .main-content {
+        width: 100%;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+    
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <h1>M. Rafa Fadhilah Gunawan</h1>
+        <p class="job-title">Desain Grafis & Siswa TJKT</p>
+
+        <h3>Kontak</h3>
+        <p>📧 rafafadhilahgunawan@gmail.com</p>
+        <p>📱 082320085815</p>
+        <p>📍 Indonesia</p>
+
+        <h3>Skills</h3>
+        <ul>
+            <li>🎨 Desain Grafis</li>
+            <li>🖥 Editing Visual</li>
+            <li>🌐 Memahami Topologi Jaringan</li>
+            <li>💻 Merakit Komputer</li>
+        </ul>
+    </aside>
+
+    <!-- MAIN -->
+    <main class="main-content">
+        
+        <section>
+            <h2>Tentang Saya</h2>
+            <p>
+                Saya adalah siswa SMK Merdeka Kota Bandung yang kreatif, disiplin, 
+                dan bertanggung jawab. Memiliki minat besar di bidang desain grafis 
+                serta terbiasa bekerja dengan detail. Saya mampu bekerja secara 
+                mandiri maupun dalam tim dan selalu berusaha memberikan hasil terbaik.
+            </p>
+        </section>
+
+        <section>
+            <h2>Pendidikan</h2>
+            <div class="item">
+                <h3>SMK Merdeka Kota Bandung - Jurusan TJKT</h3>
+                <span>2023 - Sekarang</span>
+                <p>
+                    Belajar tentang perakitan perangkat komputer, memahami topologi jaringan,
+                    instalasi sistem operasi, dan dasar administrasi jaringan.
+                </p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Bahasa</h2>
+            <p>🇮🇩 Indonesia (Aktif)</p>
+            <p>🇬🇧 English (Dasar)</p>
+        </section>
+
+    </main>
+
+</div>
+
+</body>
+</html>
